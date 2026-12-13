@@ -1,0 +1,12 @@
+Scenario,Phrase,STT Provider,IS_LONG_LOG_BUG,USER_TRANSCRIPTION,WER,Count
+Text-to-Text (Long),Long,Cloud,False,I would like the main dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,2
+Text-to-Text (Long),Long,Cloud,False,I want them in dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,1
+Audio-to-Text (Long),Long,Local,False,I want them in dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,1
+Audio-to-Text (Long),Long,Local,False,I would like the main dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,1
+Text-to-Audio (Long),Long,Cloud,False,I want them in dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,1
+Text-to-Audio (Long),Long,Cloud,False,I would like the main dish but I would like to know firstly if you have a vegetarian option in today's menu.,0.09523809523809523,1
+Text-to-Text (Short),Short,Cloud,False,I will like a steak.,0.2,2
+Text-to-Text (Short),Short,Cloud,False,I would like to speak.,0.4,2
+Audio-to-Text (Short),Short,Local,False,I would like to speak.,0.4,1
+Audio-to-Text (Short),Short,Local,False,like a steak.,0.4,1
+Text-to-Audio (Short),Short,Cloud,False,I would like a stake,0.2,1
